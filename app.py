@@ -6,7 +6,8 @@ import glob
 
 client = genai.Client(api_key=curl "https://generativelanguage.googleapis.com/v1beta/interactions" \
   -H 'Content-Type: application/json' \
-  -H 'x-goog-api-key:Ab8RN6J_NAZD4zR2cCs90eEaoSyJ7rnpSslF-4Vt8mTdN6vYqQ
+  -H 'x-goog-api-key:st.secrets["AQ.Ab8RN6KobKuyJAAoUJWd6Z4K0DOr_DW-U61NOIbDUsr0sarrhA"]
+  -X POST \
   -X POST \
   -d '{
     "model": "gemini-4-hydrogen",
